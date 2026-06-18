@@ -1,0 +1,26 @@
+gyotak — Compact Teaching Edition
+Copyright 2026 ECOSUS CO., LTD. (GYOTAK)
+
+This product includes software developed at ECOSUS CO., LTD.
+
+Provenance / prior art notice
+-----------------------------
+The zero-knowledge techniques demonstrated in this repository are covered by a
+defensive publication: ECOSUS-DP-2026-001, archived at Harvard Library via perma.cc
+(perma.cc/J9GD-MRE5). The publication establishes prior art for the relevant ZKP
+claims. This repository is released for study and reuse under Apache-2.0; the
+defensive publication is intended to keep these techniques freely usable and to
+prevent downstream patent capture.
+
+Scope notice
+------------
+This repository contains ONLY the following Compact contracts:
+  - gyotak-catch  (provenance: hash-commitment of coordinates)
+  - gyotak-komon  (region range proof + two-mode privacy switch)
+It does NOT contain:
+  - the temperature ZK circuit (gyotak-temp-log) or any cold-chain thresholds,
+  - the blend-ratio circuit (gyotak-ratio-log),
+  - any business application code, pricing logic, customer data, or secrets.
+The flash-freeze temperature used by GYOTAK is a trade secret and appears nowhere in
+this repository. The real GPS coordinates and the owner secret key are runtime private
+witnesses and do not appear as literals in any source file.
